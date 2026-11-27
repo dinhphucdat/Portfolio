@@ -77,15 +77,15 @@ const projectNames = [
 ];
 
 const thumbnails = [
-    '/projectthumbnails/dsa-ta.jpg',
-    '/projectthumbnails/media-production.jpg',
-    '/projectthumbnails/gold-leaf-project.png',
-    '/projectthumbnails/vendingmachine.png', 
-    '/projectthumbnails/alifesim.png', 
-    '/projectthumbnails/accessibility.png', 
-    '/projectthumbnails/javacalc.png', 
-    '/projectthumbnails/genegeo.png', 
-    '/projectthumbnails/algdnaseq.png'
+    `${process.env.PUBLIC_URL}/projectthumbnails/dsa-ta.jpg`,
+    `${process.env.PUBLIC_URL}/projectthumbnails/media-production.jpg`,
+    `${process.env.PUBLIC_URL}/projectthumbnails/gold-leaf-project.png`,
+    `${process.env.PUBLIC_URL}/projectthumbnails/vendingmachine.png`,
+    `${process.env.PUBLIC_URL}/projectthumbnails/alifesim.png`,
+    `${process.env.PUBLIC_URL}/projectthumbnails/accessibility.png`,
+    `${process.env.PUBLIC_URL}/projectthumbnails/javacalc.png`,
+    `${process.env.PUBLIC_URL}/projectthumbnails/genegeo.png`,
+    `${process.env.PUBLIC_URL}/projectthumbnails/algdnaseq.png`
 ];
 
 const projectLinks = [

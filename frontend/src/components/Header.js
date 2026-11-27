@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router-dom";
 const navigationLinks = [
     {
         name: "Resume",
-        href: "/resume/My_Refine_Resume_SWE.pdf",
+        href: `${process.env.PUBLIC_URL}/resume/My_Refine_Resume_SWE.pdf`,
     },
     {
         name: "LinkedIn",
