@@ -6,29 +6,21 @@ export default function AboutMe({id}) {
     const itemRefs = useRef([]);
 
     const titles = [
-        'Education', 
         'Evolution Simulation Research', 
         'Statistical Reconstruction of Moose Population Intern', 
         'Field-Programmable Gate Array Hardware Deployment', 
-        'First-Year Experience Mentor', 
-        'Sports Multimedia Production'
+        'First-Year Experience Mentor'
     ];
 
     const dates = [
-        'Sep 2023 - Present',
         '12/2024 - Present', 
         '06/2025 - 09/2025',
         '02/2025 - Present',
-        '08/2024 – 12/2024',
-        '02/2024 - Present'
+        '08/2024 – 12/2024'
     ];
 
     const descriptions = [
         [
-            'Computer Science minoring in Data Science and Biology at University of St. Thomas', 
-            'GPA: 4.00', 
-            'Courseworks: Intro to Computer Science & Prob-Solving, Intro to Statistics, Applied Regression Statistics, Data Structures, Discrete Maths, Genetic and Evolution Biology, Object-Oriented Programming, Biocommunication-Energetic', 
-        ], [
             'Successfully used sPEGG (simulating Phenotypic Evolution on General-purpose Graphics processing units) software to compute the evolutionary pattern in the Moth species, with the technical accuracy up to 90%', 
             'Incorporated CUDA to improve simulation efficiency with parallelizing algorithms'
         ], [
@@ -39,8 +31,6 @@ export default function AboutMe({id}) {
             'Refactored the efficiency test scripts from the experiment lab to an actual modular and user-friendly software to track the cell\'s electrophysiology'
         ], [
             'Collaborated with the UST First-Year Experience Team and successfully designed a program that supports freshmen while also mentoring and teaching them in class'
-        ], [
-            'Videotaping, directing, and doing the live graphics for TV-live college sports games such as soccer, basketball'
         ]
     ];
 
@@ -70,7 +60,7 @@ export default function AboutMe({id}) {
     return (
         <div style={styles.container} id={id}>
             <div style={styles.header}>
-                About Me
+                Other Experience
             </div>
             
             <div style={styles.timelineContainer}>
