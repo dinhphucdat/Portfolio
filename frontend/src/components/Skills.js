@@ -2,7 +2,6 @@ import React, { useState, useEffect, useRef } from 'react';
 
 export default function Skills({id}) {
     const [visibleItems, setVisibleItems] = useState([]);
-    const [hoveredDot, setHoveredDot] = useState(null);
     const itemRefs = useRef([]);
 
     const titles = [

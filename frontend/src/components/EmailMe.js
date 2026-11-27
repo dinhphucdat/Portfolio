@@ -391,7 +391,7 @@ export default function EmailMe({ id }) {
                                 </div>
                             )}
 
-                            <div style={styles.form}>
+                            <form style={styles.form} onSubmit={handleSubmit}>
                                 <div style={styles.inputGroup}>
                                     <label style={styles.label}>Name *</label>
                                     <input
@@ -470,7 +470,7 @@ export default function EmailMe({ id }) {
                                 >
                                     {isSubmitting ? '📧 Opening Email Client...' : '📧 Send Message'}
                                 </button>
-                            </div>
+                            </form>
 
                             <p style={styles.formNote}>
                                 💡 This will open your default email client with the message pre-filled. 
