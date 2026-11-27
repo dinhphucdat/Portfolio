@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 
-const myImagePath = "/myImage.png";
+const myImagePath = `${process.env.PUBLIC_URL}/myImage.png`;
 
 const cues = [
     "Welcome to my website!", 
@@ -17,9 +17,6 @@ function ProcessMyImage() {
                 src={myImagePath} 
                 alt="Profile" 
                 style={styles.myImage}
-                onError={(e) => {
-                    e.target.style.display = 'none';
-                }}
             />
         </div>
     );
