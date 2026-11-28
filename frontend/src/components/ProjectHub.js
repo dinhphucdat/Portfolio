@@ -68,6 +68,7 @@ const projectNames = [
     "Data Structures and Algorithms TA",
     "Multimedia Production",
     "Gold Leaf Project",
+    "Tommie Barbell",
     "Vending Machine",
     "Artificial Life Simulation", 
     "Accessibility Test",
@@ -80,6 +81,7 @@ const thumbnails = [
     `${process.env.PUBLIC_URL}/projectthumbnails/dsa-ta.jpg`,
     `${process.env.PUBLIC_URL}/projectthumbnails/media-production.jpg`,
     `${process.env.PUBLIC_URL}/projectthumbnails/gold-leaf-project.png`,
+    `${process.env.PUBLIC_URL}/projectthumbnails/tommie-barbell.png`,
     `${process.env.PUBLIC_URL}/projectthumbnails/vendingmachine.png`,
     `${process.env.PUBLIC_URL}/projectthumbnails/alifesim.png`,
     `${process.env.PUBLIC_URL}/projectthumbnails/accessibility.png`,
@@ -92,6 +94,7 @@ const projectLinks = [
     null,
     null,
     'https://greenstep.pca.state.mn.us/page/gold-leaf-challenge',
+    'https://stthomas.campuslabs.com/engage/organization/barbell',
     'https://github.com/dinhphucdat/Vending-Machine', 
     'https://github.com/dinhphucdat/Artificial-Life-Simulation', 
     'https://github.com/dinhphucdat/Accessibility-Test', 
@@ -145,6 +148,19 @@ const descriptions = [
         </>
     ),
     (
+        <>
+            <strong>SOAR: </strong>
+            I joined the Olympic-style weight-lifting club at St. Thomas last year, where I strictly 
+            followed the practice program involving heavy weights and dense lifting sets. What made 
+            it so challenging was that I did not have a good level of lean muscle mass and the 
+            complexity of standard lifting techniques. I talked to my coach and went through the 
+            techniques slowly, component by component, with her, and shifted my diet per her 
+            recommendation. After one month, I was encouraged to compete professionally by my 
+            coach and attained a high-muscle, low-fat body build that I am now so proud of every 
+            time I take a picture of myself.
+        </>
+    ),
+    (
         "This is a project where I abstracted a vending machine for my Object-Oriented Programming Course assignment. "+
         "It contains multiple classes, each for representing an item, an inventory storing multiple items, then "+
         "a money keeper to calculate prices and changes, and finally for simulating a physical vending machine."
@@ -183,7 +199,8 @@ const descriptions = [
 const keywords = [
     ["TA", "Data Structures", "Algorithms", "Java", "Interface", "Autograder", "Development", "Education"],
     ["Media Production", "College Sports", "Intercom", "Fast-pace communication"],
-    ["Capstone", "Sustainability", "Visualization", "Community-based work"],
+    ["Capstone", "Sustainability", "Gold Leaf", "Visualization", "Community-based work"],
+    ["Barbell", "Tommie", 'Weight Lifting', "Olympics"],
     ["Object-Oriented", "Abstract"],
     ["Object-Oriented", "Simulation", "Evolution", "Dynamics"],
     ["Object-Oriented", "Accessibility Analysis"],
